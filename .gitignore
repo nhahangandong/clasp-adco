@@ -1,0 +1,6 @@
+.clasp.json
+.google/
+node_modules/
+id_*
+pass.txt
+
